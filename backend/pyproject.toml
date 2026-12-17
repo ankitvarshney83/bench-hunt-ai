@@ -1,0 +1,10 @@
+[project]
+name = "benchhunt-backend"
+version = "0.1.0"
+description = "BenchHunt AI backend – US staffing job ↔ consultant matching showcase"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+pythonpath = ["."]
